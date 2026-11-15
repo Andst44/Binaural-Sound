@@ -3,7 +3,7 @@
 [Setup]
 AppId={{AF48F36F-4204-4E36-B6EF-F7DB4205B1DE}
 AppName=Immersion Sound
-AppVersion=0.1.0
+AppVersion=0.1.1
 AppPublisher=Immersion Sound
 DefaultDirName={localappdata}\Programs\Immersion Sound
 DefaultGroupName=Immersion Sound
@@ -40,6 +40,7 @@ Source: "{#AppSource}\assets\index.html"; DestDir: "{app}\assets"; Flags: ignore
 Source: "{#AppSource}\assets\sphere-audio.js"; DestDir: "{app}\assets"; Flags: ignoreversion
 Source: "INFORMATIONS.txt"; DestDir: "{app}"; Flags: ignoreversion
 
+Source: "..\ROUTAGE-AUDIO.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\LICENSE"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\THIRD_PARTY.md"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#AppSource}\WebView2-LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion

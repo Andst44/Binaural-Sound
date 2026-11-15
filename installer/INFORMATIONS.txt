@@ -1,21 +1,23 @@
-IMMERSION SOUND — version de développement non signée
+IMMERSION SOUND — application Windows 11 x64
 
-Windows 11 x64. Film, Musique, Communication, Jeu, Vidéo / POV et Concert.
+Film, Musique, Communication, Jeu, Vidéo / POV et Concert.
+Démonstration : 26 positions, souffle, tonalité et rotor d’hélicoptère synthétique.
 
-Cette édition ne contient pas VB-CABLE ni le Runtime Microsoft WebView2.
-Installe ces prérequis depuis leurs sites officiels si nécessaire :
-https://vb-audio.com/Cable/
+Cet installateur contient uniquement Immersion Sound et les bibliothèques
+Microsoft WebView2 nécessaires à son interface. Il ne contient et n’installe
+ni VB-CABLE, ni Voicemeeter, ni aucun pilote audio.
+Le Runtime Microsoft WebView2 doit déjà être installé sur le PC :
 https://developer.microsoft.com/microsoft-edge/webview2/
-VB-CABLE est un donationware de VB-Audio. Toutes les participations sont
-les bienvenues : https://shop.vb-audio.com/
-Redémarre le PC après installation du pilote VB-CABLE.
 
-Ferme l'ancienne application avec Application > Quitter complètement.
-Choisis CABLE Input comme sortie Windows, CABLE Output comme entrée dans
-Immersion Sound et ton casque comme sortie. Clique sur Démarrer le son.
-Ne coche pas « Écouter ce périphérique » dans Windows.
+La démonstration fonctionne sans câble virtuel. Pour traiter le son des films,
+jeux et autres applications, installer séparément VB-CABLE ou Voicemeeter.
+Voir ROUTAGE-AUDIO.md pour les branchements. Les microphones physiques sont
+masqués dans la liste des entrées ; choisir le casque en sortie.
 
-Les réglages sont conservés dans le dossier profile. La désinstallation
-conserve ce dossier et ne désinstalle pas les prérequis partagés.
-Smart App Control peut bloquer cette version non signée.
-Aucune protection Windows n'est modifiée par cet installateur.
+Fermer l’ancienne application via Application > Quitter complètement.
+Les réglages de l’application installée sont conservés dans son dossier profile.
+Une installation dans un nouveau dossier ne reprend pas automatiquement les
+réglages d’une ancienne version portable. La désinstallation conserve profile.
+
+Version non signée : Smart App Control peut bloquer son installation.
+Aucune protection Windows ni configuration audio système n’est modifiée.

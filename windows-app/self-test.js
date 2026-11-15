@@ -13,9 +13,9 @@
   graph.set({radius:20,cutoff:9000,directLevel:.8,bassDb:0,envelopment:.55,roomLevel:.1},true);
   check(graph.routes.length===26,'26 audio paths absent');src.start();
   const audio=await c.startRendering();let peak=0;for(const v of audio.getChannelData(0)){check(Number.isFinite(v),'Invalid samples');peak=Math.max(peak,Math.abs(v));}check(peak>0&&peak<1,'Audio render invalid');graph.destroy();
-  for(const name of ['fps','stadium','film']){$('profile').value=name;$('profile').onchange();check($('envelopment').value===({fps:'25',stadium:'85',film:'55'})[name],'Profile mismatch');}
+  for(const name of ['film','music','communication','fps','pov','concert']){$('profile').value=name;$('profile').onchange();check($('envelopment').value===({film:'55',music:'10',communication:'0',fps:'25',pov:'15',concert:'45'})[name],'Profile mismatch');}
   check($('radius').min==='5'&&$('radius').max==='30','Distance range');
   check($('volume').max==='100','Volume range');
-  chrome.webview.postMessage(JSON.stringify({ok:true,secureContext:isSecureContext,captureAPI:true,outputSelection:true,positions:26,renderPeak:peak,profiles:['film','fps','stadium'],nodeRequired:false}));
+  chrome.webview.postMessage(JSON.stringify({ok:true,secureContext:isSecureContext,captureAPI:true,outputSelection:true,positions:26,renderPeak:peak,profiles:['film','music','communication','fps','pov','concert'],nodeRequired:false}));
  }catch(e){chrome.webview.postMessage(JSON.stringify({ok:false,error:e.message}));}
 })();

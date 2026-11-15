@@ -15,13 +15,13 @@
 <button id="pole" style="margin-top:14px" hidden>Centre</button>
 <div id="positions" class="positions" aria-label="Choisir une direction"></div>
 </section>
-<section class="controls"><h2>Explorer l’espace</h2><label for="inputMode">Source audio</label><select id="inputMode"><option value="demo">Démonstration · 26 positions</option><option value="live">Films, jeux et musique · bulle à 26 positions</option></select><div id="liveSetup" hidden><p class="muted">Dans les paramètres Son de Windows, choisis la sortie virtuelle Immersion Sound (ou CABLE Input). Ici, choisis le casque ou les enceintes qui doivent recevoir le son traité.</p><button id="devices">Rechercher les périphériques</button><label for="audioInput">Entrée virtuelle</label><select id="audioInput"><option value="">Rechercher les périphériques…</option></select><label for="audioOutput">Écouter sur · casque ou enceintes</label><select id="audioOutput"><option value="">Rechercher les périphériques…</option></select><p id="deviceStatus" role="status"></p><small>Compatible avec les sorties reconnues par Windows : casques et écouteurs USB, Bluetooth ou jack, enceintes et HDMI. Le rendu binaural est conçu pour une écoute au casque ; il varie selon le modèle et l’auditeur.</small><small>Voix et scène principale devant ; ambiance répartie sur les côtés, derrière, en haut et en bas. Spatialisation créée à partir de la stéréo, sans décodage Atmos.</small><label for="profile">Profil d’écoute</label><select id="profile"><option value="film">Film</option><option value="music">Musique</option><option value="communication">Communication</option><option value="fps">Jeu</option><option value="pov">Vidéo / POV</option><option value="concert">Concert</option></select><p id="profileInfo" class="muted">Film : ambiance ample autour de toi.</p><div id="concertControls" hidden><label for="hallAmount">Ambiance de salle <output class="value" id="hallAmountValue">35 %</output></label><input id="hallAmount" type="range" min="0" max="100" value="35"><small>Réverbération de salle : discrète à ample, avec la scène devant toi.</small></div><div id="povControls" hidden><label for="roomAmount">Ambiance de pièce <output class="value" id="roomAmountValue">25 %</output></label><input id="roomAmount" type="range" min="0" max="100" value="25"><small>0 : voix sèche · 100 : pièce plus présente. Traite aussi la musique et les bruits de la vidéo.</small></div><label for="rearFocus">Présence arrière <output class="value" id="rearFocusValue">60 %</output></label><input id="rearFocus" type="range" min="0" max="100" value="60"><small>Répartit davantage l’ambiance derrière toi, sans déplacer les voix centrales. 0 : répartition équilibrée.</small><label for="envelopment">Enveloppement <output class="value" id="envelopmentValue">55 %</output></label><input id="envelopment" type="range" min="0" max="100" value="55"><small>0 : scène frontale · 100 : ambiance maximale</small></div><div class="actions"><button id="play" class="primary">Démarrer le son</button><button id="stop" disabled>Arrêter</button></div><p id="status" role="status">Prêt · volume initial faible</p>
+<section class="controls"><h2>Explorer l’espace</h2><label for="inputMode">Source audio</label><select id="inputMode"><option value="demo">Démonstration · 26 positions</option><option value="live">Films, jeux et musique · bulle à 26 positions</option></select><div id="liveSetup" hidden><p class="muted">Choisis VB-CABLE ou Voicemeeter comme sortie dans Windows, puis son entrée correspondante ici. Immersion Sound traite le son et l’envoie au casque ou aux enceintes de ton choix.</p><button id="devices">Rechercher les périphériques</button><label for="audioInput">Entrée · VB-CABLE ou Voicemeeter</label><select id="audioInput"><option value="">Rechercher les périphériques…</option></select><label for="audioOutput">Écouter sur · casque ou enceintes</label><select id="audioOutput"><option value="">Rechercher les périphériques…</option></select><p id="deviceStatus" role="status"></p><p id="routingHelp" class="muted"></p><small>Compatible avec les sorties reconnues par Windows : casques et écouteurs USB, Bluetooth ou jack, enceintes et HDMI. Le rendu binaural est conçu pour une écoute au casque ; il varie selon le modèle et l’auditeur.</small><small>Voix et scène principale devant ; ambiance répartie sur les côtés, derrière, en haut et en bas. Spatialisation créée à partir de la stéréo, sans décodage Atmos.</small><label for="profile">Profil d’écoute</label><select id="profile"><option value="film">Film</option><option value="music">Musique</option><option value="communication">Communication</option><option value="fps">Jeu</option><option value="pov">Vidéo / POV</option><option value="concert">Concert</option></select><p id="profileInfo" class="muted">Film : ambiance ample autour de toi.</p><div id="concertControls" hidden><label for="hallAmount">Ambiance de salle <output class="value" id="hallAmountValue">35 %</output></label><input id="hallAmount" type="range" min="0" max="100" value="35"><small>Réverbération de salle : discrète à ample, avec la scène devant toi.</small></div><div id="povControls" hidden><label for="roomAmount">Ambiance de pièce <output class="value" id="roomAmountValue">25 %</output></label><input id="roomAmount" type="range" min="0" max="100" value="25"><small>0 : voix sèche · 100 : pièce plus présente. Traite aussi la musique et les bruits de la vidéo.</small></div><label for="rearFocus">Présence arrière <output class="value" id="rearFocusValue">60 %</output></label><input id="rearFocus" type="range" min="0" max="100" value="60"><small>Répartit davantage l’ambiance derrière toi, sans déplacer les voix centrales. 0 : répartition équilibrée.</small><label for="envelopment">Enveloppement <output class="value" id="envelopmentValue">55 %</output></label><input id="envelopment" type="range" min="0" max="100" value="55"><small>0 : scène frontale · 100 : ambiance maximale</small></div><div class="actions"><button id="play" class="primary">Démarrer le son</button><button id="stop" disabled>Arrêter</button></div><p id="status" role="status">Prêt · volume initial faible</p>
 <label for="radius">Distance <output class="value" id="radiusValue">2,0 m</output></label><input id="radius" type="range" min="5" max="30" value="20" step="1" aria-valuetext="2 mètres"><small>50 cm à 3 m · distance virtuelle depuis toi, au centre</small>
 <label for="volume">Volume <output class="value" id="volumeValue">15 %</output></label><input id="volume" type="range" min="0" max="100" value="15">
 <label for="boost">Amplification <output class="value" id="boostValue">+6 dB</output></label><input id="boost" type="range" min="0" max="12" value="6" step="1"><small>Pour relever les sources peu fortes</small>
 <label for="bass">Basses <output class="value" id="bassValue">0 dB</output></label><input id="bass" type="range" min="-12" max="6" value="0">
 <label for="motion">Parcours</label><select id="motion"><option value="manual">Position fixe · sélection manuelle</option><option value="orbit">Rotation sur le niveau choisi</option><option value="sphere" selected>Voyage sur les cinq niveaux</option></select>
-<label for="sound">Son de test</label><select id="sound"><option value="noise">Souffle pulsé · repérage spatial</option><option value="tone">Son grave et harmoniques</option></select>
+<label for="sound">Son de test</label><select id="sound"><option value="noise">Souffle pulsé · repérage spatial</option><option value="tone">Son grave et harmoniques</option><option value="helicopter">Hélicoptère · battements du rotor (synthèse)</option></select>
 </section></div>
 <footer><p>Pour ce test, désactive le son spatial Windows (Dolby Atmos / Windows Sonic) et garde le micro du casque fermé dans les autres applications. Commence à faible volume.</p><p>Simulation binaurale expérimentale : 5 unités correspondent à un rayon virtuel de 50 cm, et 30 à 3 m. La distance ressentie au casque n’est pas calibrée et varie selon l’auditeur. Les basses passent par le casque ; aucun caisson physique n’est simulé fidèlement. Le mode Windows reçoit les films et jeux via le câble virtuel en stéréo ; il ne décode pas Dolby Atmos.</p></footer>
 </main>
@@ -32,12 +32,28 @@ const $=id=>document.getElementById(id);
 const names=['Avant','Avant droite','Droite','Arrière droite','Arrière','Arrière gauche','Gauche','Avant gauche'];
 const levelNames={'2':'Tout en haut','-2':'Tout en bas','1':'Au-dessus','0':'À hauteur des oreilles','-1':'En dessous'};
 let liveStream,liveNode,liveGraph,livePans=[],room;
-let ctx,master,pan,dry,wet,filter,bassFilter,sourceGate,noiseGain,toneGain,noise,osc,osc2,mod,modDepth;
+let ctx,master,pan,dry,wet,filter,bassFilter,sourceGate,noiseGain,toneGain,noise,osc,osc2,mod,modDepth,helicopter,helicopterGain;
 let running=false,busy=false,angle=0,elevation=0,phase=0,last=0,lastLabel='';
 const buttons=names.map((name,i)=>{const b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',String(i===0));b.onclick=()=>{$('motion').value='manual';angle=i*Math.PI/4;elevation=Number($('level').value)*Math.PI/4;updateAudio();draw();};$('positions').append(b);return b;});
 function syncLevelControls(){const pole=Math.abs(Number($('level').value))===2;$('positions').style.display=pole?'none':'';$('pole').hidden=!pole;$('pole').textContent=Number($('level').value)>0?'Centre · au-dessus de la tête':'Centre · sous les pieds';$('motion').querySelector('[value=orbit]').disabled=pole;}
 $('pole').onclick=()=>{$('motion').value='manual';elevation=Number($('level').value)*Math.PI/4;updateAudio();draw();};
 function smooth(param,value){param.setTargetAtTime(value,ctx.currentTime,.08);}
+function helicopterBuffer(context){
+ // Four seconds, integer rotor cycles and a periodic noise bed: seamless loop.
+ const rate=context.sampleRate,buffer=context.createBuffer(1,rate*4,rate),data=buffer.getChannelData(0);
+ let seed=127,low=0;const air=new Float32Array(rate);
+ for(let i=0;i<air.length;i++){seed=(Math.imul(seed,1664525)+1013904223)|0;low=.82*low+.18*(seed/2147483648);air[i]=low;}
+ // Crossfade the last 20 ms onto the start of the repeating air texture.
+ const fade=Math.round(rate*.02);
+ for(let i=0;i<fade;i++){const mix=i/(fade-1);air[rate-fade+i]=air[rate-fade+i]*(1-mix)+air[0]*mix;}
+ for(let i=0;i<data.length;i++){
+  const t=i/rate,rotor=2*Math.PI*18*t+.12*Math.sin(2*Math.PI*2*t);
+  const beat=Math.pow((1+Math.cos(rotor))*.5,7);
+  const rumble=.10*Math.sin(2*Math.PI*54*t)+.055*Math.sin(2*Math.PI*108*t);
+  data[i]=rumble+(.10+.55*beat)*air[i%rate]+.22*beat*Math.sin(rotor);
+ }
+ return buffer;
+}
 function initAudio(){
  ctx=new AudioContext(); master=ctx.createGain();master.gain.value=0;
  const limiter=ctx.createDynamicsCompressor();limiter.threshold.value=-12;limiter.knee.value=8;limiter.ratio.value=12;limiter.attack.value=.003;limiter.release.value=.2;master.connect(limiter).connect(ctx.destination);
@@ -46,6 +62,7 @@ function initAudio(){
  noiseGain=ctx.createGain();noiseGain.gain.value=.22;toneGain=ctx.createGain();toneGain.gain.value=0;
  const buffer=ctx.createBuffer(1,ctx.sampleRate*3,ctx.sampleRate);const data=buffer.getChannelData(0);let prev=0;for(let i=0;i<data.length;i++){prev=.55*prev+.45*(Math.random()*2-1);data[i]=prev;}noise=ctx.createBufferSource();noise.buffer=buffer;noise.loop=true;noise.connect(noiseGain).connect(sourceGate);noise.start();
  osc=ctx.createOscillator();osc.type='triangle';osc.frequency.value=150;osc2=ctx.createOscillator();osc2.type='sine';osc2.frequency.value=75;osc.connect(toneGain);osc2.connect(toneGain);toneGain.connect(sourceGate);osc.start();osc2.start();
+ helicopterGain=ctx.createGain();helicopterGain.gain.value=0;helicopter=ctx.createBufferSource();helicopter.buffer=helicopterBuffer(ctx);helicopter.loop=true;helicopter.connect(helicopterGain).connect(sourceGate);helicopter.start();
  bassFilter=ctx.createBiquadFilter();bassFilter.type='lowshelf';bassFilter.frequency.value=160;
  filter=ctx.createBiquadFilter();filter.type='lowpass';filter.Q.value=.5;sourceGate.connect(bassFilter).connect(filter);
  pan=ctx.createPanner();pan.panningModel='HRTF';pan.distanceModel='inverse';pan.rolloffFactor=0; // Distance cues are controlled separately, not by master volume.
@@ -75,6 +92,7 @@ function updateAudio(){
  smooth(pan.positionX,r*Math.cos(elevation)*Math.sin(angle));smooth(pan.positionY,r*Math.sin(elevation));smooth(pan.positionZ,-r*Math.cos(elevation)*Math.cos(angle));
  smooth(filter.frequency,cutoff);smooth(dry.gain,direct);smooth(wet.gain,ambience);smooth(bassFilter.gain,b);smooth(master.gain,running?(v/100)*Math.pow(10,Number($('boost').value)/20):0);
  const live=$('inputMode').value==='live';
+ const rotor=!live&&$('sound').value==='helicopter';smooth(helicopterGain.gain,rotor?.8:0);smooth(modDepth.gain,rotor?0:.25);
  smooth(noiseGain.gain,!live&&$('sound').value==='noise'?.65:0);smooth(toneGain.gain,!live&&$('sound').value==='tone'?.12:0);
  if(liveGraph){const profile=$('profile').value;const fps=profile==='fps',music=profile==='music',communication=profile==='communication',pov=profile==='pov',concert=profile==='concert';
  liveGraph.set({radius:r,cutoff:(pov||concert)?16000:communication?12000:music?20000:fps?Math.max(9000,cutoff):cutoff,directLevel:concert?Math.max(.9,direct):(communication||music||pov)?1:fps?Math.max(.8,direct):direct,bassDb:(communication||pov)?Math.min(b,0):b,envelopment:communication?0:Number($('envelopment').value)/100,roomLevel:communication?0:ambience*(music?.03:fps?.15:1),communication,pov,concert,rearFocus:Number($('rearFocus').value)/100,hallAmount:Number($('hallAmount').value)/100,roomAmount:Number($('roomAmount').value)/100});}
@@ -117,29 +135,38 @@ function installSettingsSaving(){
  document.addEventListener('visibilitychange',()=>{if(document.hidden)saveSettings();});
 }
 
-function isVirtualOutput(label){return /CABLE|VB.Audio|Immersion Sound/i.test(label);}
+function isVirtualOutput(label){return /CABLE|VB.Audio|Voicemeeter|Immersion Sound/i.test(label);}
+function isSupportedInput(label){return /CABLE(?:-[A-D])? Output|Voicemeeter (?:Out [AB][1-5]|(?:(?:Aux|VAIO3) )?Output)\b/i.test(label);}
+function syncRoutingHelp(){
+ const name=$('audioInput').selectedOptions[0]?.text||'';
+ $('routingHelp').textContent=/Voicemeeter/i.test(name)?
+  'Voicemeeter : envoie le son Windows vers Voicemeeter Input, puis active le bus correspondant à l’entrée choisie ici (B1, B2 ou B3). Pour éviter le double son, désactive A1/A2/A3 sur cette tranche si ces sorties vont vers ton casque. Avec Out A1–A5, évite aussi toute écoute physique de ce même bus.':
+  'VB-CABLE : sortie Windows CABLE Input (ou Immersion Sound), entrée ici CABLE Output. Laisse « Écouter ce périphérique » décoché dans Windows pour éviter le double son.';
+}
+$('audioInput').addEventListener('change',syncRoutingHelp);
 function fillDevices(devices){
  for(const [id,kind] of [['audioInput','audioinput'],['audioOutput','audiooutput']]){
   const select=$(id),previous=select.value,saved=savedSettings.devices?.[id];select.replaceChildren();
-  const available=devices.filter(d=>d.kind===kind&&d.deviceId&&d.deviceId!=='default'&&d.deviceId!=='communications'&&(kind!=='audiooutput'||!isVirtualOutput(d.label)));
+  const available=devices.filter(d=>d.kind===kind&&d.deviceId&&d.deviceId!=='default'&&d.deviceId!=='communications'&&(kind==='audioinput'?isSupportedInput(d.label):!isVirtualOutput(d.label)));
   for(const [i,d] of available.entries())select.add(new Option(d.label||((kind==='audioinput'?'Entrée ':'Sortie ')+(i+1)+' · autorisation nécessaire'),d.deviceId));
-  if(!available.length)select.add(new Option('Aucun périphérique accessible · autoriser l’audio',''));
+  if(!available.length)select.add(new Option(kind==='audioinput'?'Aucune entrée VB-CABLE ou Voicemeeter détectée · autoriser et rechercher':'Aucun périphérique accessible · autoriser l’audio',''));
   // Prefer the physical Windows default when available, never a particular brand.
   const defaultOutput=devices.find(d=>d.kind==='audiooutput'&&d.deviceId==='default');
   const stereo=available.filter(d=>!/hands[ -]?free|mains[ -]?libres|headset.*ag audio/i.test(d.label));
   const defaultPhysical=stereo.find(d=>defaultOutput?.groupId&&d.groupId===defaultOutput.groupId);
-  const preferredDevice=id==='audioInput'?available.find(d=>/CABLE Output/i.test(d.label)):
+  const preferredDevice=id==='audioInput'?available.find(d=>isSupportedInput(d.label)):
     defaultPhysical||stereo.find(d=>/headphones|headset|casque|écouteurs|earbuds/i.test(d.label))||stereo[0]||available[0];
   const preferred=preferredDevice?{value:preferredDevice.deviceId}:null;
   const remembered=available.find(d=>d.deviceId===saved?.id)||available.find(d=>saved?.label&&d.label===saved.label);
   if(remembered)select.value=remembered.deviceId;else if([...select.options].some(o=>o.value===previous&&previous))select.value=previous;else if(preferred)select.value=preferred.value;
   if(!saved&&select.value){savedSettings.devices??={};savedSettings.devices[id]={id:select.value,label:select.selectedOptions[0].text};}
  }
+ syncRoutingHelp();
 }
 function audioError(e){
  const help=' Dans Edge, ouvre http://127.0.0.1:18765 puis autorise le microphone pour cette adresse. Page actuelle : '+location.origin+'.';
  if(e.name==='NotAllowedError'||e.name==='SecurityError')return 'L’accès audio est refusé par le navigateur ou Windows.'+help;
- if(e.name==='NotFoundError')return 'Aucune entrée audio accessible. Vérifie que CABLE Output est activé dans Windows.';
+ if(e.name==='NotFoundError')return 'Aucune entrée audio accessible. Vérifie que VB-CABLE ou Voicemeeter est installé et que son entrée est activée dans Windows.';
  if(e.name==='NotReadableError')return 'L’entrée audio est occupée ou indisponible. Ferme les applications qui la monopolisent, puis réessaie.';
  return 'Détection audio impossible : '+e.message+help;
 }
@@ -154,14 +181,14 @@ async function scanDevices(requestPermission=false){
  try{
   const initial=await navigator.mediaDevices.enumerateDevices();if(version!==deviceScanVersion)return;fillDevices(initial);
   if(requestPermission){
-   try{const cable=initial.find(d=>d.kind==='audioinput'&&/CABLE Output/i.test(d.label));permissionStream=await navigator.mediaDevices.getUserMedia({audio:cable?{deviceId:{exact:cable.deviceId},echoCancellation:false,noiseSuppression:false,autoGainControl:false}:true});}
+   try{const cable=initial.find(d=>d.kind==='audioinput'&&d.deviceId===$('audioInput').value&&isSupportedInput(d.label));permissionStream=await navigator.mediaDevices.getUserMedia({audio:cable?{deviceId:{exact:cable.deviceId},echoCancellation:false,noiseSuppression:false,autoGainControl:false}:true});}
    catch(e){permissionError=e;}
    const authorizedDevices=await navigator.mediaDevices.enumerateDevices();if(version!==deviceScanVersion)return;fillDevices(authorizedDevices);
   }
   if(permissionError){$('deviceStatus').textContent=audioError(permissionError)+' ['+permissionError.name+']';return;}
   const inputs=[...$('audioInput').options].filter(o=>o.value).length, outputs=[...$('audioOutput').options].filter(o=>o.value).length;
   if(requestPermission&&(!inputs||!outputs)){$('deviceStatus').textContent='Autorisation demandée, mais '+inputs+' entrée(s) et '+outputs+' sortie(s) accessibles. Vérifie l’accès au microphone pour les applications de bureau dans Windows et ouvre la démo à http://127.0.0.1:18765 dans Edge.';return;}
-  const ready=/CABLE Output/i.test($('audioInput').selectedOptions[0]?.text||'')&&!!$('audioOutput').value&&!isVirtualOutput($('audioOutput').selectedOptions[0]?.text||'');
+  const ready=isSupportedInput($('audioInput').selectedOptions[0]?.text||'')&&!!$('audioOutput').value&&!isVirtualOutput($('audioOutput').selectedOptions[0]?.text||'');
   $('deviceStatus').textContent=ready?'Entrée virtuelle détectée. Choisis ton casque ou tes enceintes, puis démarre.':'Clique sur « Autoriser et rechercher » pour afficher les noms des périphériques. Si aucune demande ne s’ouvre, utilise lancer-immersion.cmd.';
  }catch(e){if(version===deviceScanVersion)$('deviceStatus').textContent=audioError(e);}
  finally{if(permissionStream)permissionStream.getTracks().forEach(t=>t.stop());if(version===deviceScanVersion&&requestPermission)permissionScanPending=false;}
@@ -174,7 +201,7 @@ $('inputMode').onchange=()=>{stop();syncModeUI();if($('inputMode').value==='live
 async function connectLive(){
  if(!ctx.setSinkId)throw new Error('La sélection de sortie nécessite une version récente de Edge ou Chrome.');
  const input=$('audioInput').selectedOptions[0],output=$('audioOutput').selectedOptions[0];
- if(!input||!/CABLE Output/i.test(input.text))throw new Error('Sélectionne CABLE Output comme entrée.');
+ if(!input||!input.value||!isSupportedInput(input.text))throw new Error('Sélectionne CABLE Output ou une sortie Voicemeeter (Out B1/B2/B3, Output ou Aux Output) comme entrée.');
  if(!output||!output.value||isVirtualOutput(output.text))throw new Error('Choisis une sortie physique : casque ou enceintes. La sortie virtuelle est exclue pour éviter une boucle audio.');
  await ctx.setSinkId(output.value);
  liveStream=await navigator.mediaDevices.getUserMedia({audio:{deviceId:{exact:input.value},channelCount:{ideal:2},echoCancellation:false,noiseSuppression:false,autoGainControl:false}});

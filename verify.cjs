@@ -15,6 +15,11 @@ const {pathToFileURL}=require('node:url');
  await page.selectOption('#inputMode','demo');
  await page.click('#play');await page.waitForTimeout(300);
  assert.equal(await page.evaluate(()=>ctx.state),'running');
+ await page.selectOption('#sound','helicopter');await page.waitForTimeout(600);
+ const rotor=await page.evaluate(()=>{const d=helicopter.buffer.getChannelData(0);return {gain:helicopterGain.gain.value,noise:noiseGain.gain.value,tone:toneGain.gain.value,loop:helicopter.loop,peak:d.reduce((a,b)=>Math.max(a,Math.abs(b)),0),finite:d.every(Number.isFinite),seam:Math.abs(d[0]-d[d.length-1])};});
+ assert.ok(rotor.gain>.79&&rotor.noise<.001&&rotor.tone<.001&&rotor.loop&&rotor.finite&&rotor.peak>.1&&rotor.peak<1&&rotor.seam<.03);
+ await page.selectOption('#sound','noise');
+
  for(const level of ['-1','0','1']){
   await page.selectOption('#level',level);
   for(const name of ['Avant','Avant droite','Droite','Arrière droite','Arrière','Arrière gauche','Gauche','Avant gauche']){

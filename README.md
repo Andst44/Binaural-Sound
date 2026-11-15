@@ -17,10 +17,12 @@ Aucune signature SignPath n'est obtenue à ce jour.
 
 Installer les prérequis depuis leurs éditeurs :
 - [Microsoft WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
-- [VB-CABLE](https://vb-audio.com/Cable/), puis redémarrer Windows.
+- Pour le son des autres applications : [VB-CABLE](https://vb-audio.com/Cable/) ou [Voicemeeter](https://vb-audio.com/Voicemeeter/), installé séparément.
 
 VB-CABLE est un produit séparé de VB-Audio, donationware ; les contributions
 sont les bienvenues sur https://shop.vb-audio.com/. Il n'est pas inclus ici.
+
+Le setup n’installe aucun pilote audio, ni VB-CABLE ni Voicemeeter. La démonstration fonctionne sans eux. Voir [le guide de routage](ROUTAGE-AUDIO.md) pour les deux possibilités.
 
 Dans Windows, sélectionner CABLE Input comme sortie. Dans Immersion Sound,
 autoriser l'accès audio, sélectionner CABLE Output en entrée et le casque en
@@ -89,3 +91,7 @@ la lecture est arrêtée. Arrêter le son pour changer de sortie.
 
 Le binaural est conçu pour un casque. Le rendu sur enceintes diffère et aucune
 calibration universelle ni validation sur tous les modèles n'est revendiquée.
+
+## Son de test
+
+En Démonstration, choisir « Hélicoptère · battements du rotor (synthèse) » pour écouter les déplacements. Seules les entrées VB-CABLE et Voicemeeter sont proposées pour le son en direct.
